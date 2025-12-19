@@ -1,4 +1,4 @@
-# ML Project Setup
+# CNN from Scratch project Setup
 
 This project uses a Python virtual environment under `.venv` and depends on NumPy and pandas.
 
