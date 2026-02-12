@@ -36,3 +36,5 @@ python MNIST.py
 ## Environment
 - Python: 3.13 (via `.venv`)
 - Installed: `numpy==2.3.5`, `pandas==2.3.3`
+
+P.S. To anyone who is trying to clone this repo and testing it in your local device, beware that the CNN is very very slow, I remember I waited for 2 days to it to finish calculation to finally achieve a accuracy of 96.53% on the MNIST test dataset ... :(  Enjoy..
